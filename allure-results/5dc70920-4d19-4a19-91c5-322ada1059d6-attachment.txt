@@ -1,2 +1,0 @@
-Success message visible: false
-Error: This username already exists.
