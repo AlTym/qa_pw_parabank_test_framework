@@ -77,5 +77,4 @@ export class InternalNavigation extends BaseComponent {
       await this.#logOutLink.click();
     });
   }
-
 }

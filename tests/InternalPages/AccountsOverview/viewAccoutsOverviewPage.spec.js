@@ -14,4 +14,4 @@ test('Account overview page shows accounts', async ({
   await accountsOverviewPage.assertAccontTableIsVisible();
   await accountsOverviewPage.waitForFirstRowVisible();
   await accountsOverviewPage.assertAccontTableRowsGreaterThanOne();
-});
+}); 

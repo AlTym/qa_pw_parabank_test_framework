@@ -26,3 +26,4 @@ test('Sign up positive', async ({
   await registerPage.clickRegisterButton();
   await registerPage.assertWelcomePageHasUsername(user.username);
 });
+ 

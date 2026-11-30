@@ -9,3 +9,4 @@ test('Sign in negative', async ({
   await homePage.login(user.username, user.password);
   await homePage.assertErrorMessageHasText(LOGIN_ERROR);
 });
+ 

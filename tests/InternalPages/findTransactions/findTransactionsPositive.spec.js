@@ -18,4 +18,4 @@ const amount = '123';
   await findTransactionsPage.clickFindByAmountButton();
   await findTransactionsPage.assertTransactionTesultTextIsVisible();
   await findTransactionsPage.assertTransactionTableIsVisible();
-});
+}); 

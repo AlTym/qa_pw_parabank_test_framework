@@ -20,3 +20,4 @@ const amount = '123';
   await requestLoanPage.assertLoanStatusIsApproved();
   await requestLoanPage.clickNewAccLink();
 });
+ 

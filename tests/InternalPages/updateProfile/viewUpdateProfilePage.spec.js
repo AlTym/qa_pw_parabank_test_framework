@@ -20,4 +20,4 @@ const name = 'name';
   await updateProfilePage.assertProfileUpdated();
   await updateProfilePage.refresh();
   await updateProfilePage.assertFirstNameFieldHaveValue(name);
-});
+}); 

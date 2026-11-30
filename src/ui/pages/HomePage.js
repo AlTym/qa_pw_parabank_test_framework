@@ -39,12 +39,6 @@ export class HomePage extends BasePage{
     });
   }
 
-  async clickSomething() {
-    await this.step(`Click something`, async () => {
-      // example method
-    });
-  }
-
   async clickForgotLoginInfoLink() {
     await this.step(`Click Forgot Login Info Link`, async () => {
       await this.forgotInfoLink.click();
@@ -54,12 +48,6 @@ export class HomePage extends BasePage{
   async clickRegisterLink() {
     await this.step(`Click Register link`, async () => {
       await this.registerLink.click();
-    });
-  }
-
-  async assertSomething() {
-    await this.step(`Assert something`, async () => {
-      expect(true).toBe(true);
     });
   }
 }

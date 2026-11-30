@@ -7,4 +7,4 @@ export const test = mergeTests(
   genericTest, 
   authTest, 
   pagesTest
-);
+); 

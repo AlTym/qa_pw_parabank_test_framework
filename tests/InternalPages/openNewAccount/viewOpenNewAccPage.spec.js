@@ -15,3 +15,4 @@ test('Opening new account', async ({
   await openNewAccountPage.clickOpenNewAccButton();
   await openNewAccountPage.assertAccountOpened();
 });
+ 

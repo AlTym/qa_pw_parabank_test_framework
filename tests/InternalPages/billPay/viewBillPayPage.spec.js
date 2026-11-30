@@ -28,3 +28,4 @@ const amount = '123';
 
   await billPayPage.assertPaymentCompleteTextIsVisible();
 });
+ 

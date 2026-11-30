@@ -55,5 +55,4 @@ test.describe('Find transactions negative tests', () => {
     await findTransactionsPage.assertDateRangeErrorIsVisible(
       DATE_RANGE_ERROR);
   });
-
 });

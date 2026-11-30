@@ -40,4 +40,4 @@ test('Negative sign up', async ({
     'password', EMPTY_PASSWORD_ERROR);
   await registerPage.assertRepeatPasswordErrorIsVisible(
     EMPTY_REPEAT_PASSWORD_ERROR);
-});
+}); 

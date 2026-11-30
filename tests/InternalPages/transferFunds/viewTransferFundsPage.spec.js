@@ -18,3 +18,4 @@ const amount = '123';
   await transferFundsPage.clickTransferButton();
   await transferFundsPage.assertTransferCompleteTextIsVisible();
 });
+ 

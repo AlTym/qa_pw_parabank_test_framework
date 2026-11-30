@@ -9,4 +9,4 @@ export class BaseComponent {
   async step(title, stepToRun) {
     return await testStep(title, stepToRun, this.userId);
   }
-}
+} 

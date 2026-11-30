@@ -13,6 +13,7 @@ export function generateNewUserData(logger = null) {
     ssn: faker.string.numeric(9),
     username: `user_${Date.now()}_${Math.floor(Math.random() * 1000)}`,
     password: faker.internet.password(),
+    
   };
 
   if (logger) {

@@ -14,4 +14,3 @@ export const EMPTY_SSN_ERROR = 'Social Security Number is required.';
 export const EMPTY_USERNAME_ERROR = 'Username is required.';
 export const EMPTY_PASSWORD_ERROR = 'Password is required.';
 export const EMPTY_REPEAT_PASSWORD_ERROR = 'Password confirmation is required.';
-
